@@ -1,19 +1,25 @@
+<div align="center">
+
 
 <br/><br/>
 </div>
 
 
+<div align="center">
+</div>
 
 - 🔭 Saat ini sedang mengerjakan **proyek pribadi & open source**
 - 🌱 Sedang belajar **teknologi baru setiap hari**
 - 💬 Tanya saya soal **coding, web, dan hal-hal teknologi**
 - ⚡ Fun fact: **kopi hitam + layar gelap = produktivitas maksimal**
 
+ taufik@ea:~$ _
 ---
 
 
 <div align="center">
 
+![Bug Hunter](https://img.shields.io/badge/BUG_HUNTER-000000?style=for-the-badge&logo=hackerone&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
@@ -37,5 +43,5 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/taufiksptra)
 [![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emailkamu@gmail.com)
-
-
+[![Website](https://img.shields.io/badge/sukasuka.org-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://belumpunya.saya)
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/)
