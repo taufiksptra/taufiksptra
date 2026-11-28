@@ -1,47 +1,41 @@
 
+<br/><br/>
+</div>
 
-### Things I am currently working on: 
-- Search webshell everiday xD
 
 
-#### Cycle of my life:
-- Sleep
-- Eat
-- Ngeshell
-- Repeat
+- 🔭 Saat ini sedang mengerjakan **proyek pribadi & open source**
+- 🌱 Sedang belajar **teknologi baru setiap hari**
+- 💬 Tanya saya soal **coding, web, dan hal-hal teknologi**
+- ⚡ Fun fact: **kopi hitam + layar gelap = produktivitas maksimal**
 
-#### Programming languages and tools: 
-<p>
-	<img width="50%" align="right" src="https://github-readme-stats.vercel.app/api?username=taufiksptra&&show_icons=true&theme=radical" />
+---
 
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/java/java-ar21.svg"></code>
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/python/python-ar21.svg"></code>
-<code><img width="8%" src="https://www.vectorlogo.zone/logos/r-project/r-project-icon.svg"></code>
-<br />
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-ar21.svg"></code>
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg"></code>
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/mongodb/mongodb-ar21.svg"></code>
-<br />
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/apache_spark/apache_spark-ar21.svg"></code>
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-ar21.svg"></code>
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg"></code>
-</p>
-</a>
-<h4 align="center">Contact</h4>                
-<p align="center">
 
-  </a>
-   <a href="https://t.me/unknwz">
-   <img src="https://img.shields.io/badge/Telegram-__unknwz-blue">
-   </a>
-</a>
-   <a href="https://www.instagram.com/unknwz">
-   <img src="https://img.shields.io/badge/instagram-______unknwzgreen">
-   </a>
-</a>
+<div align="center">
 
-   <a href="https://www.facebook.com/unknwz">
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=white)
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white)
+<br/>
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white)
 
-   <img src="https://img.shields.io/badge/Facebook-unknwz-ff69b4">
+<br/>
 
-   </a>
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=taufiksptra&show_icons=true&hide_border=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff" alt="stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taufiksptra&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=ffffff" alt="langs" />
+
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/taufiksptra)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emailkamu@gmail.com)
+
+
